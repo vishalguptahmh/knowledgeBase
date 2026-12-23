@@ -59,6 +59,7 @@ folder under `docs/` for a genuinely new subject.
 ### DevOps & security
 - [Docker](docs/devops/docker.md)
 - [Cryptography](docs/security/cryptography.md)
+- [Post-quantum cryptography](docs/security/post-quantum-cryptography.md)
 
 ### Testing & product
 - [Test-driven development](docs/testing/test-driven-development.md)
